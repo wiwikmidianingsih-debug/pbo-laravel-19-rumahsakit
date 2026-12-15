@@ -1,10 +1,2 @@
-﻿# RS Sehat Sentosa
-
-Aplikasi Web Sistem Informasi Rumah Sakit.
-
-## Menjalankan Aplikasi
-1. composer install
-2. Copy-Item .env.example .env
-3. php artisan key:generate
-4. php artisan migrate --seed
-5. php artisan serve
+# pbo-laravel-19-rumahsakit
+Tugas Besar PBO x Laravel (Kelas PBO - A) — Sistem Informasi Rumah Sakit (RS Sehat Sentosa) dengan penerapan 14 konsep PBO.
