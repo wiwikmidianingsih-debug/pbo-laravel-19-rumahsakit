@@ -136,7 +136,10 @@ Sistem ini disusun dengan memisahkan logika domain dan layanan dari controller m
 
 
 * **Dashboard Pengelola (Admin):**
-  
+* 
+  **email: admin@rumahsakit.test:**
+*
+  **password: AdminRS2026**
 <img width="956" height="481" alt="5 halaman admin" src="https://github.com/user-attachments/assets/2f4faf9e-072d-45d1-9263-a4ad9c0721f2" />
 
 
