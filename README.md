@@ -165,4 +165,4 @@ Sistem ini disusun dengan memisahkan logika domain dan layanan dari controller m
 
 ## 🎥 Video Demonstrasi
 
-**Tautan YouTube (15–20 Menit):** [Tambahkan tautan video demonstrasi YouTube di sini]
+https://youtu.be/ShypivDSoHc
